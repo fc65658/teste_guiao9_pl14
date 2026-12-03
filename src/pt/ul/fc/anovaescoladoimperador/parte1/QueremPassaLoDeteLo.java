@@ -12,7 +12,7 @@ public class QueremPassaLoDeteLo {
     public static void kUZCO() {
         // Por defeito rapido = false (modo lento), usado so durante o desenvolvimento.
         // Quem chama deve usar rapido = true.
-        kUZCO(false);
+        kUZCO(true);
     }
 
     public static void kUZCO(boolean rapido) {
@@ -35,12 +35,6 @@ public class QueremPassaLoDeteLo {
 
     public static void temMuitaPintaESabeUsarOOlhar() {
         System.out.println("Tem muita pinta e sabe usar o olhar");
-        // Esta pausa estava aqui para testar o programa com muita carga. Tem de ser removida antes de
-        // entregar.
-        long fim = System.nanoTime() + 1000 * 10 * 1_000_000L;
-        while (System.nanoTime() < fim) {
-            // espera ativa
-        }
     }
 
     public static void eComOsLivrosTemUmaBelaParaOAjudar() {

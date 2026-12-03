@@ -15,7 +15,7 @@ public class RepeteEstaACaminhoDoTronoEDoSucesso {
         vaiAprenderOAbc();
         // Atenção: este valor de espera serve apenas para testar. Mudar para 0 quando
         // acabarem os testes, senao fica tudo lentissimo.
-        RepeteQueremPassaLoDeteLo.queremPassaLoDeteLo(5_000);
+        RepeteQueremPassaLoDeteLo.queremPassaLoDeteLo(0);
         RepeteQueremPassaLoDeteLo.kUZCO();
         // Espera desligada (0 ms)!
         RepeteQueremPassaLoDeteLo.kuzcoKuzcoVaiLa(0);
